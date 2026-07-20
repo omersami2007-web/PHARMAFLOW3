@@ -1,0 +1,6 @@
+{
+  "name": "PharmaFlow",
+  "description": "Enterprise pharmaceuticals CRM with secure multi-tenant isolation, real-time device session binding, brute-force security, and expired subscription guardrails.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
